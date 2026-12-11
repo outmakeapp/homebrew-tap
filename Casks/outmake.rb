@@ -1,6 +1,6 @@
 cask "outmake" do
-  version "0.15.4,20261210072957"
-  sha256 "a3c4a27f65f16f0ff93f96de8e0e6a0895c147f1145c67304d4114bfc34a0e10"
+  version "0.16,20261211103931"
+  sha256 "41be79c0518b74c2253f0a88289635a8c1ea65e9ac478ac6e640aebbc37e222f"
 
   url "https://outmake.app/updates/Outmake-#{version.csv.second}.dmg"
   name "Outmake"
